@@ -1,0 +1,12 @@
+<!doctype html><html lang="th"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Retail Data Story Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<main><header><div class="eyebrow">DATA STORY • THAILAND RETAIL • 2019 BASE YEAR</div><h1>โอกาสออนไลน์โตชัด แต่ควรทดลองก่อนขยายงบ</h1><p class="sub">ดัชนีระดับประเทศช่วยชี้โอกาสทางธุรกิจ ต้องใช้ผลประกอบการของบริษัทประกอบการตัดสินใจ</p></header>
+<div class="filters"><label for="end">วิเคราะห์ถึงเดือน</label><select id="end" aria-label="วิเคราะห์ถึงเดือน"></select><span id="period" class="sub"></span><div class="legend"><span><i class="dot" style="background:#007f82"></i>ไปรษณีย์ / อินเทอร์เน็ต</span><span><i class="dot" style="background:#5c7192"></i>ห้าง / ร้านค้าทั่วไป</span></div></div>
+<div class="grid">
+<section class="panel full" id="trendPanel"><h2 id="trendTitle"></h2><div id="trend"></div><div class="source">ที่มา: ธนาคารแห่งประเทศไทย ตาราง EC_EI_032_S3 • retail_index_tidy.csv • ดัชนี 2019 = 100</div></section>
+<section class="panel" id="growthPanel"><h2 id="growthTitle"></h2><p class="note" id="growthPeriod"></p><div id="growth"></div><div class="source">ที่มา: ธปท. EC_EI_032_S3 • คำนวณจากไฟล์ CSV ที่แนบ<br>เทียบค่าเฉลี่ยปี 2019 ของแต่ละหมวด ไม่ใช่ส่วนแบ่งตลาด</div></section>
+<section class="panel" id="volPanel"><h2 id="volTitle"></h2><p class="note" id="volPeriod"></p><div id="vol"></div><div class="source">ที่มา: ธปท. EC_EI_032_S3 • คำนวณจากไฟล์ CSV ที่แนบ<br>Population SD ของ MoM • ไม่ได้ปรับฤดูกาลเพิ่มเติม</div></section>
+<section class="panel full" id="advancedPanel" style="display:none"><h2>ความผันผวนรายเดือนของออนไลน์สูงกว่า แต่ทั้งสองหมวดมีจังหวะแกว่ง</h2><p class="note">Small multiples ใช้แกนเวลาและแกน Y เดียวกัน • อัตราเปลี่ยนแปลงรายเดือน (%)</p><div id="advanced"></div><div class="source">ที่มา: ธปท. EC_EI_032_S3 • retail_index_tidy.csv • ก.พ. 2019–ส.ค. 2026 • SD: ออนไลน์ 10.51 จุดร้อยละ; ห้างและร้านทั่วไป 8.38 จุดร้อยละ</div></section>
+</div><p class="decision"><b>ข้อเสนอ:</b> ทดลองพัฒนาช่องทางออนไลน์ 6 เดือน ทบทวนทุก 2 เดือน โดยติดตามกำไรส่วนเพิ่มและต้นทุนลูกค้าใหม่ก่อนขยายงบ<br><span class="note">หมวด 35 รวมการสั่งซื้อทางไปรษณีย์และอินเทอร์เน็ต; หมวด 23 รวมห้าง ซูเปอร์มาร์เก็ต และร้านทั่วไป • ส.ค. 2026 เป็น estimate</span></p></main>
+<script src="data.js"></script>
+<script src="script.js"></script></html>
